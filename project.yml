@@ -1,0 +1,38 @@
+name: YouTubeDistanceBrowser
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+settings:
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+  DEVELOPMENT_TEAM: ""
+targets:
+  YouTubeDistanceBrowser:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - "*.yml"
+          - "*.md"
+          - ".github"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.YouTubeDistanceBrowser
+      INFOPLIST_FILE: Info.plist
+      CODE_SIGN_IDENTITY: ""
+      CODE_SIGNING_REQUIRED: NO
+      CODE_SIGNING_ALLOWED: NO
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: YouTube Distance
+        UILaunchScreen: {}
+        NSCameraUsageDescription: 顔との距離を測定して画面を保護するため
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIRequiresFullScreen: true
